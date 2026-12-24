@@ -59,8 +59,8 @@
             </p>
             <dl class="stats">
                 <div class="stat">
-                    <dt>kaggle tier</dt>
-                    <dd>Grandmaster</dd>
+                    <dt>kaggle medals</dt>
+                    <dd>5 gold <span>9 silver, 2 bronze</span></dd>
                 </div>
                 <div class="stat">
                     <dt>prize finishes</dt>
@@ -113,8 +113,9 @@
                         of papyrus scrolls into what looks like a collection of charred logs. For nearly two thousand years, nobody could read them.
                         The Vesuvius Challenge is trying to change that by using CT scanning and machine learning to virtually
                         unwrap and read these scrolls without physically unrolling them, which would destroy them.
-                        I trained models that would generate topologically sound
-                        scroll segments, <a href="https://www.kaggle.com/competitions/vesuvius-challenge-surface-detection/leaderboard">finishing 22nd out of 1391 participants in a Kaggle competition</a>.
+                        I trained 3D U-Nets with topology-aware losses, which penalize breaks and false connections in the
+                        predicted surface, to produce topologically sound scroll segments,
+                        <a href="https://www.kaggle.com/competitions/vesuvius-challenge-surface-detection/leaderboard">finishing 22nd out of 1391 teams in a Kaggle competition</a>.
                     </p>
                     <ul class="project-tags">
                         <li>Convolutional Neural Networks</li>
@@ -132,9 +133,10 @@
                         difficulty and fewer experimentally resolved structures usable for training data.
                         Stanford's Rhiju Das hosted a Kaggle competition to stimulate research, and I
                         explored methods based on both AlphaFold and language models
-                        to try to improve the state of the art. My approach relied neither on templates nor MSAs,
-                        and finished <a href="https://www.kaggle.com/competitions/stanford-rna-3d-folding/leaderboard">24th of 1516 contestants in the first Stanford competition</a>,
-                        and <a href="https://www.kaggle.com/competitions/stanford-rna-3d-folding-2/leaderboard">48th of 1867 contestants in the second Stanford competition</a>.
+                        to try to improve the state of the art. My approach to the first competition used neither templates nor MSAs
+                        and finished <a href="https://www.kaggle.com/competitions/stanford-rna-3d-folding/leaderboard">24th of 1516 teams</a>.
+                        For the second, I built a template-based pipeline around a fine-tuned Protenix model
+                        and finished <a href="https://www.kaggle.com/competitions/stanford-rna-3d-folding-2/leaderboard">48th of 1867 teams</a>.
                     </p>
                     <ul class="project-tags">
                         <li>Transformers</li>
@@ -149,8 +151,9 @@
                     <p class="project-description">
                         Can LLMs solve Mathematical Olympiad level problems? While OpenAI and other foundational model
                         trainers have pushed the limits of what can be done given infinite resources, this competition
-                        posed the question of what could be implemented on 4xL4 GPUs in a finite amount of compute time. I
-                        finished <a href="https://www.kaggle.com/competitions/ai-mathematical-olympiad-progress-prize-2/leaderboard">34th of 2213</a>
+                        posed the question of what could be implemented on 4xL4 GPUs in a finite amount of compute time.
+                        My approach centered on performance and throughput optimization, to get the most out of the model
+                        within those limits. I finished <a href="https://www.kaggle.com/competitions/ai-mathematical-olympiad-progress-prize-2/leaderboard">34th of 2213</a>
                         on the Kaggle leaderboard for the "Progress Prize 2" competition (closed April 1, 2025).
                     </p>
                     <ul class="project-tags">
@@ -160,6 +163,23 @@
                     </ul>
                 </article>
 
+                <article class="project">
+                    <h3 class="project-title">ARC-AGI-2</h3>
+                    <p class="project-result">95 / 1455</p>
+                    <p class="project-description">
+                        Visual puzzles requiring reasoning and symbolic knowledge are straightforward for humans to solve,
+                        but have been a challenge for even frontier LLMs. See this <a href="https://www.nytimes.com/interactive/2025/03/26/business/ai-smarter-human-intelligence-puzzle.html">New York Times article</a>
+                        from March 2025 for a description of the challenge. I explored approaches based on both
+                        Bonnet and Macfarlane's <a href="https://arxiv.org/abs/2411.08706">Latent Program Networks</a>
+                        and Jolicoeur-Martineau's <a href="https://arxiv.org/abs/2510.04871">Tiny Recursive Models</a>,
+                        and finished <a href="https://www.kaggle.com/competitions/arc-prize-2025/leaderboard">95th of 1455 teams</a> in ARC Prize 2025.
+                    </p>
+                    <ul class="project-tags">
+                        <li>Program Synthesis</li>
+                        <li>Abstract Reasoning</li>
+                        <li>Transformers</li>
+                    </ul>
+                </article>
 
             </div>
         </div>
@@ -173,6 +193,7 @@
                 <img src="grandmaster.png" alt="Kaggle Competitions Grandmaster badge" class="kaggle-badge-img" width="96" height="96" loading="lazy" decoding="async">
                 <div>
                     <p class="kaggle-rank">Competitions Grandmaster</p>
+                    <p class="kaggle-medals">5 gold, 9 silver, and 2 bronze medals. Highest global ranking: 46th.</p>
                     <a href="https://www.kaggle.com/hallayang" target="_blank" rel="noopener" class="text-link">View full Kaggle profile</a>
                 </div>
             </div>
@@ -233,6 +254,7 @@
                     <span class="timeline-period">2026–</span>
                     <div>
                         <h3 class="timeline-title">Senior Quantitative Researcher <span class="org">Balyasny Asset Management</span></h3>
+                        <p class="timeline-description">Systematic equity research.</p>
                     </div>
                 </li>
                 <li class="timeline-item">
@@ -300,14 +322,14 @@
             <h3 class="subsection-title">Papers</h3>
             <ol class="timeline">
                 <li class="timeline-item">
-                    <span class="timeline-period">SSRN</span>
+                    <span class="timeline-period">2007</span>
                     <div>
                         <h3 class="timeline-title"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=972193">Do Industry-Specific Performance Measures Predict Returns? The Case of Same-Store Sales</a></h3>
                         <p class="timeline-description">Showed that hand-collected monthly data on same-store sales could be used to forecast quarterly earnings and equity returns.</p>
                     </div>
                 </li>
                 <li class="timeline-item">
-                    <span class="timeline-period">SSRN</span>
+                    <span class="timeline-period">2007</span>
                     <div>
                         <h3 class="timeline-title"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=882536">Dynamic Portfolio Selection in Arbitrage</a></h3>
                         <p class="timeline-description">Derived optimal trading strategies for equity pairs trades and other arbitrage opportunities, with empirical results using Royal Dutch-Shell as a canonical mean-reverting spread.</p>
